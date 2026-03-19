@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Cyberpunk Birthday Theme - Deep Black + Neon Pink */
+
+@layer base {
+  :root {
+    /* Cyberpunk dark theme as default for this experience */
+    --background: 0 0% 0%;
+    --foreground: 330 100% 70%;
+
+    --card: 0 0% 2%;
+    --card-foreground: 330 100% 70%;
+
+    --popover: 0 0% 2%;
+    --popover-foreground: 330 100% 70%;
+
+    /* Neon pink as primary */
+    --primary: 330 100% 60%;
+    --primary-foreground: 0 0% 0%;
+
+    /* Darker pink for secondary */
+    --secondary: 330 80% 30%;
+    --secondary-foreground: 330 100% 70%;
+
+    --muted: 0 0% 10%;
+    --muted-foreground: 330 50% 50%;
+
+    --accent: 330 100% 50%;
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 330 50% 20%;
+    --input: 330 50% 20%;
+    --ring: 330 100% 60%;
+
+    --radius: 0.5rem;
+
+    /* Cyberpunk specific tokens */
+    --neon-pink: 330 100% 60%;
+    --neon-pink-glow: 330 100% 70%;
+    --neon-pink-dim: 330 80% 40%;
+    --cyber-black: 0 0% 0%;
+    --cyber-dark: 0 0% 3%;
+
+    --sidebar-background: 0 0% 2%;
+    --sidebar-foreground: 330 100% 70%;
+    --sidebar-primary: 330 100% 60%;
+    --sidebar-primary-foreground: 0 0% 0%;
+    --sidebar-accent: 330 80% 20%;
+    --sidebar-accent-foreground: 330 100% 70%;
+    --sidebar-border: 330 50% 20%;
+    --sidebar-ring: 330 100% 60%;
+  }
+
+  .dark {
+    --background: 0 0% 0%;
+    --foreground: 330 100% 70%;
+
+    --card: 0 0% 2%;
+    --card-foreground: 330 100% 70%;
+
+    --popover: 0 0% 2%;
+    --popover-foreground: 330 100% 70%;
+
+    --primary: 330 100% 60%;
+    --primary-foreground: 0 0% 0%;
+
+    --secondary: 330 80% 30%;
+    --secondary-foreground: 330 100% 70%;
+
+    --muted: 0 0% 10%;
+    --muted-foreground: 330 50% 50%;
+
+    --accent: 330 100% 50%;
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 330 50% 20%;
+    --input: 330 50% 20%;
+    --ring: 330 100% 60%;
+
+    --sidebar-background: 0 0% 2%;
+    --sidebar-foreground: 330 100% 70%;
+    --sidebar-primary: 330 100% 60%;
+    --sidebar-primary-foreground: 0 0% 0%;
+    --sidebar-accent: 330 80% 20%;
+    --sidebar-accent-foreground: 330 100% 70%;
+    --sidebar-border: 330 50% 20%;
+    --sidebar-ring: 330 100% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .neon-glow {
+    text-shadow: 
+      0 0 5px hsl(var(--neon-pink)),
+      0 0 10px hsl(var(--neon-pink)),
+      0 0 20px hsl(var(--neon-pink)),
+      0 0 40px hsl(var(--neon-pink-glow)),
+      0 0 80px hsl(var(--neon-pink-glow));
+  }
+
+  .neon-glow-subtle {
+    text-shadow: 
+      0 0 5px hsl(var(--neon-pink)),
+      0 0 10px hsl(var(--neon-pink)),
+      0 0 20px hsl(var(--neon-pink-dim));
+  }
+}
